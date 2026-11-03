@@ -1,0 +1,7 @@
+#define IDR_ORDER_ONE 201
+#define IDR_ORDER_TWO 202
+#define IDI_APP_ICON 101
+
+IDI_APP_ICON ICON "assets/app-icon.ico"
+IDR_ORDER_ONE RCDATA "assets/load-order-one.png"
+IDR_ORDER_TWO RCDATA "assets/load-order-two.png"

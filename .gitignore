@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+.idea/
+publish/
+build/
+dist/
+native/*.exe
+native/*.obj
